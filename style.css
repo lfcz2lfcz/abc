@@ -1,0 +1,115 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f4f4f4;
+  color: #333;
+}
+
+header {
+  background: #0077b6;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+main {
+  padding: 20px;
+}
+
+.services ul {
+  list-style: none;
+  padding: 0;
+}
+
+.services li {
+  background: #e0e0e0;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.chatbot {
+  margin-top: 30px;
+}
+
+#chatbox {
+  background: white;
+  border: 1px solid #ccc;
+  padding: 10px;
+  max-width: 500px;
+  margin: auto;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+#chatlog {
+  height: 200px;
+  overflow-y: auto;
+  border-bottom: 1px solid #ccc;
+  margin-bottom: 10px;
+  padding: 5px;
+}
+
+#userInput {
+  width: 70%;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+button {
+  padding: 8px 12px;
+  background: #0077b6;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #023e8a;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  background: #0077b6;
+  color: white;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
+
+@media (max-width: 600px) {
+  #chatbox {
+    width: 100%;
+  }
+
+  #userInput {
+    width: 60%;
+  }
+}
+
+/* Ajustes para el botón de WhatsApp */
+.whatsapp-button {
+  text-align: center;
+  margin-top: 20px;
+  display: block;
+}
+
+.whatsapp {
+  background-color: #25D366;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  display: inline-block;
+  text-decoration: none; /* Elimina subrayado de enlace */
+  margin-top: 10px;
+}
+
+.whatsapp:hover {
+  background-color: #128C7E;
+}
